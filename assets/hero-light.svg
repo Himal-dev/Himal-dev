@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Himal Mangla, Lead AI Engineer. I lead production AI work across retrieval, agents, inference and evaluation. My focus is reliability, cost and measurable quality.">
+<style>
+.name { font: 700 72px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1c1913; letter-spacing: -2.4px; }
+.sub { font: 500 27px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #5f5747; letter-spacing: -0.4px; }
+.line { font: 600 25px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1c1913; letter-spacing: -0.5px; }
+.mono { font: 600 15px 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace; fill: #5f5747; letter-spacing: 3px; }
+.ring { animation: ringpulse 7s ease-in-out infinite; }
+@keyframes ringpulse { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .ring { animation: none; opacity: 1; } }
+</style>
+<rect x="56" y="52" width="38" height="5" fill="#c96a12"/>
+<text class="mono" x="108" y="65">LEAD AI ENGINEER</text>
+<text class="name" x="56" y="152">Himal Mangla</text>
+<text class="sub" x="56" y="204">I lead production AI work across retrieval,</text>
+<text class="sub" x="56" y="240">agents, inference and evaluation.</text>
+<text class="line" x="56" y="300">My focus is reliability, cost and</text>
+<text class="line" x="56" y="334">measurable quality.</text>
+<circle cx="1040" cy="162" r="72" fill="none" stroke="#d9cdb2" stroke-width="1"/>
+<circle cx="1040" cy="162" r="108" fill="none" stroke="#d9cdb2" stroke-width="1"/>
+<circle cx="1040" cy="162" r="144" fill="none" stroke="#d9cdb2" stroke-width="1"/>
+<circle cx="716" cy="54" r="2.6" fill="#cbbfa5"/>
+<circle cx="716" cy="90" r="2.6" fill="#cbbfa5"/>
+<circle cx="716" cy="126" r="2.6" fill="#cbbfa5"/>
+<circle cx="716" cy="162" r="2.6" fill="#cbbfa5"/>
+<circle cx="716" cy="198" r="2.6" fill="#cbbfa5"/>
+<circle cx="716" cy="234" r="2.6" fill="#cbbfa5"/>
+<circle cx="716" cy="270" r="2.6" fill="#cbbfa5"/>
+<circle cx="716" cy="306" r="2.6" fill="#cbbfa5"/>
+<circle cx="752" cy="54" r="2.6" fill="#cbbfa5"/>
+<circle cx="752" cy="90" r="2.6" fill="#cbbfa5"/>
+<circle cx="752" cy="126" r="2.6" fill="#cbbfa5"/>
+<circle cx="752" cy="162" r="2.6" fill="#cbbfa5"/>
+<circle cx="752" cy="198" r="2.6" fill="#cbbfa5"/>
+<circle cx="752" cy="234" r="2.6" fill="#cbbfa5"/>
+<circle cx="752" cy="270" r="2.6" fill="#cbbfa5"/>
+<circle cx="752" cy="306" r="2.6" fill="#cbbfa5"/>
+<circle cx="788" cy="54" r="2.6" fill="#cbbfa5"/>
+<circle cx="788" cy="90" r="2.6" fill="#cbbfa5"/>
+<circle cx="788" cy="126" r="2.6" fill="#cbbfa5"/>
+<circle cx="788" cy="162" r="2.6" fill="#cbbfa5"/>
+<circle cx="788" cy="198" r="2.6" fill="#cbbfa5"/>
+<circle cx="788" cy="234" r="2.6" fill="#cbbfa5"/>
+<circle cx="788" cy="270" r="2.6" fill="#cbbfa5"/>
+<circle cx="788" cy="306" r="2.6" fill="#cbbfa5"/>
+<circle cx="824" cy="54" r="2.6" fill="#cbbfa5"/>
+<circle cx="824" cy="90" r="2.6" fill="#cbbfa5"/>
+<circle cx="824" cy="126" r="2.6" fill="#cbbfa5"/>
+<circle cx="824" cy="162" r="2.6" fill="#cbbfa5"/>
+<circle cx="824" cy="198" r="2.6" fill="#cbbfa5"/>
+<circle cx="824" cy="234" r="2.6" fill="#cbbfa5"/>
+<circle cx="824" cy="270" r="2.6" fill="#cbbfa5"/>
+<circle cx="824" cy="306" r="2.6" fill="#cbbfa5"/>
+<circle cx="860" cy="54" r="2.6" fill="#cbbfa5"/>
+<circle cx="860" cy="90" r="2.6" fill="#cbbfa5"/>
+<circle cx="860" cy="126" r="2.6" fill="#cbbfa5"/>
+<circle cx="860" cy="162" r="2.6" fill="#cbbfa5"/>
+<circle cx="860" cy="198" r="2.6" fill="#cbbfa5"/>
+<circle cx="860" cy="234" r="2.6" fill="#cbbfa5"/>
+<circle cx="860" cy="270" r="2.6" fill="#cbbfa5"/>
+<circle cx="860" cy="306" r="2.6" fill="#cbbfa5"/>
+<circle cx="896" cy="54" r="2.6" fill="#cbbfa5"/>
+<circle cx="896" cy="90" r="2.6" fill="#cbbfa5"/>
+<circle cx="896" cy="126" r="2.6" fill="#cbbfa5"/>
+<circle cx="896" cy="162" r="2.6" fill="#cbbfa5"/>
+<circle cx="896" cy="198" r="2.6" fill="#cbbfa5"/>
+<circle cx="896" cy="234" r="2.6" fill="#cbbfa5"/>
+<circle cx="896" cy="270" r="2.6" fill="#cbbfa5"/>
+<circle cx="896" cy="306" r="2.6" fill="#cbbfa5"/>
+<circle cx="932" cy="54" r="2.6" fill="#cbbfa5"/>
+<circle cx="932" cy="90" r="2.6" fill="#cbbfa5"/>
+<circle cx="932" cy="126" r="2.6" fill="#cbbfa5"/>
+<circle cx="932" cy="162" r="2.6" fill="#cbbfa5"/>
+<circle cx="932" cy="198" r="2.6" fill="#cbbfa5"/>
+<circle cx="932" cy="234" r="2.6" fill="#cbbfa5"/>
+<circle cx="932" cy="270" r="2.6" fill="#cbbfa5"/>
+<circle cx="932" cy="306" r="2.6" fill="#cbbfa5"/>
+<circle cx="968" cy="54" r="2.6" fill="#cbbfa5"/>
+<circle cx="968" cy="90" r="2.6" fill="#cbbfa5"/>
+<circle cx="968" cy="126" r="2.6" fill="#cbbfa5"/>
+<circle cx="968" cy="162" r="2.6" fill="#cbbfa5"/>
+<circle cx="968" cy="198" r="2.6" fill="#cbbfa5"/>
+<circle cx="968" cy="234" r="2.6" fill="#cbbfa5"/>
+<circle cx="968" cy="270" r="2.6" fill="#cbbfa5"/>
+<circle cx="968" cy="306" r="2.6" fill="#cbbfa5"/>
+<circle cx="1004" cy="54" r="2.6" fill="#cbbfa5"/>
+<circle cx="1004" cy="90" r="2.6" fill="#cbbfa5"/>
+<circle cx="1004" cy="126" r="2.6" fill="#cbbfa5"/>
+<circle cx="1004" cy="162" r="2.6" fill="#cbbfa5"/>
+<circle cx="1004" cy="198" r="2.6" fill="#cbbfa5"/>
+<circle cx="1004" cy="234" r="2.6" fill="#cbbfa5"/>
+<circle cx="1004" cy="270" r="2.6" fill="#cbbfa5"/>
+<circle cx="1004" cy="306" r="2.6" fill="#cbbfa5"/>
+<circle cx="1040" cy="54" r="2.6" fill="#cbbfa5"/>
+<circle cx="1040" cy="90" r="2.6" fill="#cbbfa5"/>
+<circle cx="1040" cy="126" r="2.6" fill="#cbbfa5"/>
+<circle cx="1040" cy="162" r="2.6" fill="#cbbfa5"/>
+<circle cx="1040" cy="198" r="2.6" fill="#cbbfa5"/>
+<circle cx="1040" cy="234" r="2.6" fill="#cbbfa5"/>
+<circle cx="1040" cy="270" r="2.6" fill="#cbbfa5"/>
+<circle cx="1040" cy="306" r="2.6" fill="#cbbfa5"/>
+<circle cx="1076" cy="54" r="2.6" fill="#cbbfa5"/>
+<circle cx="1076" cy="90" r="2.6" fill="#cbbfa5"/>
+<circle cx="1076" cy="126" r="2.6" fill="#cbbfa5"/>
+<circle cx="1076" cy="162" r="2.6" fill="#cbbfa5"/>
+<circle cx="1076" cy="198" r="2.6" fill="#cbbfa5"/>
+<circle cx="1076" cy="234" r="2.6" fill="#cbbfa5"/>
+<circle cx="1076" cy="270" r="2.6" fill="#cbbfa5"/>
+<circle cx="1076" cy="306" r="2.6" fill="#cbbfa5"/>
+<circle cx="1112" cy="54" r="2.6" fill="#cbbfa5"/>
+<circle cx="1112" cy="90" r="2.6" fill="#cbbfa5"/>
+<circle cx="1112" cy="126" r="2.6" fill="#cbbfa5"/>
+<circle cx="1112" cy="162" r="2.6" fill="#cbbfa5"/>
+<circle cx="1112" cy="198" r="2.6" fill="#cbbfa5"/>
+<circle cx="1112" cy="234" r="2.6" fill="#cbbfa5"/>
+<circle cx="1112" cy="270" r="2.6" fill="#cbbfa5"/>
+<circle cx="1112" cy="306" r="2.6" fill="#cbbfa5"/>
+<circle cx="1148" cy="54" r="2.6" fill="#cbbfa5"/>
+<circle cx="1148" cy="90" r="2.6" fill="#cbbfa5"/>
+<circle cx="1148" cy="126" r="2.6" fill="#cbbfa5"/>
+<circle cx="1148" cy="162" r="2.6" fill="#cbbfa5"/>
+<circle cx="1148" cy="198" r="2.6" fill="#cbbfa5"/>
+<circle cx="1148" cy="234" r="2.6" fill="#cbbfa5"/>
+<circle cx="1148" cy="270" r="2.6" fill="#cbbfa5"/>
+<circle cx="1148" cy="306" r="2.6" fill="#cbbfa5"/>
+<circle class="ring" cx="824" cy="198" r="11" fill="none" stroke="#14655a" stroke-width="1.6"/>
+<circle class="ring" cx="932" cy="162" r="11" fill="none" stroke="#14655a" stroke-width="1.6"/>
+<circle class="ring" cx="1040" cy="198" r="11" fill="none" stroke="#14655a" stroke-width="1.6"/>
+<circle class="ring" cx="1112" cy="162" r="11" fill="none" stroke="#14655a" stroke-width="1.6"/>
+<path d="M716,198 L752,198 L788,198 L824,198 L824,162 L860,162 L896,162 L932,162 L932,198 L968,198 L1004,198 L1040,198 L1040,162 L1076,162 L1112,162 L1112,126 L1148,126" fill="none" stroke="#c96a12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="824" cy="198" r="3.5" fill="#c96a12"/>
+<circle cx="932" cy="162" r="3.5" fill="#c96a12"/>
+<circle cx="1040" cy="198" r="3.5" fill="#c96a12"/>
+<circle cx="1112" cy="162" r="3.5" fill="#c96a12"/>
+<circle r="6.5" fill="#b3392b"><animateMotion dur="7s" repeatCount="indefinite" path="M716,198 L752,198 L788,198 L824,198 L824,162 L860,162 L896,162 L932,162 L932,198 L968,198 L1004,198 L1040,198 L1040,162 L1076,162 L1112,162 L1112,126 L1148,126"/></circle>
+</svg>
